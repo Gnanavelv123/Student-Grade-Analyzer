@@ -1,0 +1,14 @@
+STUDENT GRADE ANALYZER REPORT
+==================================================
+
+Student Name: smiley
+Python: 85.0
+Java: 80.0
+DBMS: 76.0
+Mathematics: 92.0
+Computer Networks: 93.0
+Total: 426.0
+Average: 85.20
+Grade: A
+Result: PASS
+--------------------------------------------------
